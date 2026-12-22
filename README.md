@@ -29,7 +29,6 @@ Feel free to reach out if you’d like to connect or collaborate:
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/siju-jacob-61ab54b8/)
-- [Portfolio](https://sijujacobs.github.io/sijujacob/)
 
 
 ---
